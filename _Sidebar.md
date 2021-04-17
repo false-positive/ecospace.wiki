@@ -2,6 +2,6 @@
 
 ### [Home](/false-positive/ecospace/wiki)
 
-### [Installing and running ECOspace](/false-positive/ecospace/wiki/Installing-and-running-ECOspace)
+### [Installing and Running](/false-positive/ecospace/wiki/Installing-and-Running)
 
 ### [API Reference](/false-positive/ecospace/wiki/Api-reference)
