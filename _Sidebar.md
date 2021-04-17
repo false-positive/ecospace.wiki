@@ -1,4 +1,5 @@
-# Wiki
+# Overview
+
 [Home](https://github.com/false-positive/ecospace/wiki)
 
 [Installing and running ECOspace](https://github.com/false-positive/ecospace/wiki/Installing-and-running-ECOspace)
