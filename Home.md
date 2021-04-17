@@ -1,2 +1,2 @@
 ## Welcome to the home page of the wiki
-Currently the only useful wiki pages are [api reference](https://github.com/false-positive/ecospace/wiki/Endpoint-docs) and [Installing and running ECOspace](https://github.com/false-positive/ecospace/wiki/Installing-and-running-ECOspace). As time goes on new entries will be added.
+Currently the only useful wiki pages are the [api reference](https://github.com/false-positive/ecospace/wiki/Endpoint-docs) and [Installing and running ECOspace](https://github.com/false-positive/ecospace/wiki/Installing-and-running-ECOspace). As time goes on new entries will be added.
