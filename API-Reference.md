@@ -1,4 +1,4 @@
-# Documentation for the `ECOspace` API
+# Documentation for the ECOspace API
 
 All the API endpoints are available under the `/api/` URL prefix.
 
