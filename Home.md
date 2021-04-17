@@ -1,1 +1,2 @@
-Welcome to the ecospace wiki!
+## Welcome to the home page of the wiki
+Currently the only useful wiki page is the [endpoint documentation](https://github.com/false-positive/ecospace/wiki/Endpoint-docs). As time goes on new things will be added.
