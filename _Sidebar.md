@@ -1,7 +1,7 @@
 # Overview
 
-[Home](https://github.com/false-positive/ecospace/wiki)
+[Home](/wiki)
 
-[Installing and running ECOspace](https://github.com/false-positive/ecospace/wiki/Installing-and-running-ECOspace)
+[Installing and running ECOspace](/wiki/Installing-and-running-ECOspace)
 
-[Api reference ](https://github.com/false-positive/ecospace/wiki/Api-reference)
+[API Reference ](/wiki/Api-reference)
