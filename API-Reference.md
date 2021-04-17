@@ -1,6 +1,6 @@
-# The `ECOspace` Backend
+# Documentation for the `ECOspace` API
 
-This is the backend of the `ECOspace` social media platform.
+All the API endpoints are available under the `/api/` URL prefix.
 
 ## Basic API usage
 
@@ -16,6 +16,8 @@ From most endpoints, you can expect a json response, similar to this:
 The `data` field may not be present if there's an error.
 
 Users and events are accessed with request arguments.
+
+### The shape of the data
 
 An user's data looks like this:
 
@@ -77,7 +79,7 @@ Get a list of all users
 
 Status codes:
 
--   `200 Ok` - everything went well
+-   `200 OK` - everything went well
 
 Example response:
 
